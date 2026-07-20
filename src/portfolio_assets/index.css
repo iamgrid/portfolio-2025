@@ -609,7 +609,7 @@ table tr th:last-child, table tr td:last-child {
 	margin: 1em 0 0;
 }
 
-.profiles__container a {
+.profiles__container a, .button--link {
 	display: inline-block;
 	background: rgba(255, 255, 255, 0.12);
 	border-radius: 0.3em;
@@ -620,7 +620,7 @@ table tr th:last-child, table tr td:last-child {
 	transition: var(--bezier);
 }
 
-.profiles__container a:hover {
+.profiles__container a:hover, .button--link:hover {
 	background: rgba(255, 255, 255, 0.25);
 }
 
@@ -750,6 +750,14 @@ table tr th:last-child, table tr td:last-child {
 
 .cv__content {
 	padding-top: 1em;
+}
+
+.cv__content .button--link {
+	margin-top: 1em;
+}
+
+.cv__content .single__dot {
+	padding-top: 2em;
 }
 
 footer {
