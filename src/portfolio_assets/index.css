@@ -648,16 +648,6 @@ table tr th:last-child, table tr td:last-child {
 	margin-bottom: 0.4em;
 }
 
-.demo-projects__ai-disclosure {
-	text-align: justify;
-	font-size: 0.8em;
-	color: rgba(255, 255, 255, 0.6);
-	line-height: 1.6em;
-	padding: 0 1em 0;
-	transform: translateY(-3px);
-
-}
-
 .demo-project {
 	display: block;
 	border: 1px solid #ffffff00;
